@@ -1,0 +1,36 @@
+lugar,operacion,habitaciones,n,mediana_local,mediana_usd,moneda,pais,estudio_url,periodo
+Bolivia,alquiler,0-1,868,400,400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,2,661,550,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,3,846,750,750,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,4+,436,1400,1400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,0-1,37,535,535,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,2,39,600,600,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,3,72,1000,1000,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Centro, Santa Cruz de la Sierra (Bolivia)",alquiler,0-1,72,361,361,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-centro-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Centro, Santa Cruz de la Sierra (Bolivia)",alquiler,2,50,450,450,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-centro-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Centro, Santa Cruz de la Sierra (Bolivia)",alquiler,3,50,750,750,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-centro-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Cochabamba (Bolivia),alquiler,0-1,38,250,250,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-cochabamba-bolivia,diciembre de 2026
+Cochabamba (Bolivia),alquiler,2,36,345,345,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-cochabamba-bolivia,diciembre de 2026
+Cochabamba (Bolivia),alquiler,3,45,400,400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-cochabamba-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,0-1,298,450,450,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,2,157,850,850,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,3,70,1464,1464,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,4+,36,1571,1571,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,0-1,81,435,435,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,2,119,500,500,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,3,180,724,724,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,4+,69,1500,1500,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-la-paz-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,0-1,173,400,400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,2,130,546,546,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,3,213,700,700,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,4+,113,1300,1300,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,0-1,70,395,395,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,2,55,571,571,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,3,75,790,790,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,4+,48,1110,1110,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,0-1,748,400,400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,2,503,600,600,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,3,613,790,790,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,4+,355,1400,1400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Urubó, Santa Cruz de la Sierra (Bolivia)",alquiler,3,72,1300,1300,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-urubo-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Urubó, Santa Cruz de la Sierra (Bolivia)",alquiler,4+,110,3000,3000,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-urubo-santa-cruz-de-la-sierra-bolivia,diciembre de 2026

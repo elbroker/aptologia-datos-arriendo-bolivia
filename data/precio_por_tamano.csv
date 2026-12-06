@@ -1,0 +1,32 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Bolivia,alquiler,<40,221,300,10,300,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,40-69,584,420,8,420,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,70-99,420,550,6,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,100-149,457,600,5,600,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bolivia,diciembre de 2026
+Bolivia,alquiler,150+,933,1100,4,1100,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,70-99,34,550,6,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,100-149,34,712,6,712,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Calacoto, La Paz (Bolivia)",alquiler,150+,77,1200,5,1200,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-calacoto-la-paz-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,<40,73,350,10,350,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,40-69,193,472,10,472,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,70-99,99,720,9,720,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,100-149,81,1000,9,1000,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Equipetrol, Santa Cruz de la Sierra (Bolivia)",alquiler,150+,81,1570,7,1570,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-equipetrol-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,40-69,58,440,8,440,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,70-99,75,500,6,500,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,100-149,113,550,5,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-la-paz-bolivia,diciembre de 2026
+La Paz (Bolivia),alquiler,150+,188,1200,4,1200,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-la-paz-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,<40,44,320,10,320,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,40-69,125,420,9,420,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,70-99,87,503,6,503,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,100-149,87,550,5,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Norte, Santa Cruz de la Sierra (Bolivia)",alquiler,150+,238,1000,4,1000,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-norte-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,40-69,47,400,8,400,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,70-99,39,590,7,590,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,100-149,35,650,5,650,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+"Oeste, Santa Cruz de la Sierra (Bolivia)",alquiler,150+,89,930,4,930,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-oeste-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,<40,193,316,10,316,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,40-69,504,428,8,428,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,70-99,316,550,7,550,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,100-149,296,636,5,636,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
+Santa Cruz de la Sierra (Bolivia),alquiler,150+,722,1100,4,1100,USD,Bolivia,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santa-cruz-de-la-sierra-bolivia,diciembre de 2026
